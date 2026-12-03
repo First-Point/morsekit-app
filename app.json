@@ -1,0 +1,26 @@
+{
+  "name": "MorseKit",
+  "storeName": {
+    "ios": "MorseKit: Morse Code Trainer",
+    "android": "MorseKit: Morse Code Trainer"
+  },
+  "developer": {
+    "name": "First Point",
+    "legalName": "First Point Yazılım Limited Şirketi",
+    "url": "https://firstpoint.com.tr",
+    "github": "https://github.com/First-Point"
+  },
+  "platforms": ["ios", "android"],
+  "category": "Education",
+  "price": "free with optional Premium (Field Operator) subscription",
+  "stores": {
+    "appStore": "https://apps.apple.com/us/app/morsekit-morse-code-trainer/id6761839923",
+    "googlePlay": "https://play.google.com/store/apps/details?id=app.morsekit.morse.code.translator.cw.trainer"
+  },
+  "website": "https://morsekit.com",
+  "privacyPolicy": "https://morsekit.com/en/privacy-policy",
+  "terms": "https://morsekit.com/en/terms-and-conditions",
+  "accessibility": "https://morsekit.com/en/accessibility",
+  "support": "https://form.jotform.com/261402818394055",
+  "updated": "2026-12-03"
+}

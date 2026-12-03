@@ -4,8 +4,8 @@
 
 MorseKit is a Morse code trainer and translator for iOS and Android developed by First Point (First Point Yazılım Limited Şirketi, Ankara, Turkey). Short, audio-first lessons teach you to hear, decode and send Morse code, and a set of signal tools keeps a translator, an alphabet chart and a flashlight SOS in your pocket. It ships under its own brand at morsekit.com.
 
-[![Download on the App Store](https://img.shields.io/badge/App%20Store-iOS-000000?logo=apple&logoColor=white)](https://apps.apple.com/us/app/morsekit-morse-code-trainer/id6761839923)
-[![Get it on Google Play](https://img.shields.io/badge/Google%20Play-Android-414141?logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=app.morsekit.morse.code.translator.cw.trainer)
+[![Download on the App Store](https://img.shields.io/badge/App%20Store-iOS-000000?logo=apple&logoColor=white)](https://apps.apple.com/us/app/morsekit-morse-code-trainer/id6761839923?pt=127606142&ct=github-morsekit-app-readme&mt=8)
+[![Get it on Google Play](https://img.shields.io/badge/Google%20Play-Android-414141?logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=app.morsekit.morse.code.translator.cw.trainer&referrer=utm_source%3Dgithub%26utm_medium%3Dreadme%26utm_campaign%3Dmorsekit-app)
 
 > This repository holds the public product documentation for MorseKit.
 
@@ -17,7 +17,7 @@ MorseKit is a Morse code trainer and translator for iOS and Android developed by
 | Platforms | iOS, Android |
 | Price | Free to download, with an optional Premium (Field Operator) subscription |
 | Category | Education |
-| Website | https://morsekit.com |
+| Website | [https://morsekit.com](https://morsekit.com?utm_source=github&utm_medium=readme&utm_campaign=morsekit-app) |
 | Privacy policy | https://morsekit.com/en/privacy-policy |
 | Terms | https://morsekit.com/en/terms-and-conditions |
 | Accessibility | https://morsekit.com/en/accessibility |
@@ -53,7 +53,7 @@ Beginners, Scouts, campers, and amateur radio operators who want to practice CW.
 **Are there printable cheat sheets?**
 Yes. Free Morse code cheat sheet PDFs in many languages are at https://github.com/First-Point/morsekit-resources.
 
-More about MorseKit, including the free web tools, is at https://morsekit.com.
+More about MorseKit, including the free web tools, is at [https://morsekit.com](https://morsekit.com?utm_source=github&utm_medium=readme&utm_campaign=morsekit-app).
 
 ## Screenshots
 
@@ -73,10 +73,10 @@ More about MorseKit, including the free web tools, is at https://morsekit.com.
 
 ## Official links
 
-- Website: https://morsekit.com
-- Company: https://firstpoint.com.tr and https://github.com/First-Point
-- App Store: https://apps.apple.com/us/app/morsekit-morse-code-trainer/id6761839923
-- Google Play: https://play.google.com/store/apps/details?id=app.morsekit.morse.code.translator.cw.trainer
+- Website: [https://morsekit.com](https://morsekit.com?utm_source=github&utm_medium=readme&utm_campaign=morsekit-app)
+- Company: [https://firstpoint.com.tr](https://firstpoint.com.tr?utm_source=github&utm_medium=readme&utm_campaign=morsekit-app) and https://github.com/First-Point
+- App Store: [https://apps.apple.com/us/app/morsekit-morse-code-trainer/id6761839923](https://apps.apple.com/us/app/morsekit-morse-code-trainer/id6761839923?pt=127606142&ct=github-morsekit-app-readme&mt=8)
+- Google Play: [https://play.google.com/store/apps/details?id=app.morsekit.morse.code.translator.cw.trainer](https://play.google.com/store/apps/details?id=app.morsekit.morse.code.translator.cw.trainer&referrer=utm_source%3Dgithub%26utm_medium%3Dreadme%26utm_campaign%3Dmorsekit-app)
 - Printable cheat sheets: https://github.com/First-Point/morsekit-resources
 - Machine-readable facts: [app.json](app.json)
 
